@@ -20,17 +20,21 @@ Este laboratorio incluyo la aplicacion de conceptos basicos de interfaz dentro d
 
 
 ## Estructura de Carpetas o Directorios
-A continuación se presenta un esquema en árbol que explica de manera visual qué contiene cada carpeta principal para facilitar la lectura del código:
+A continuación se presenta un esquema en árbol que explica de manera visual qué contiene el repositorio para facilitar la lectura del código:
 
 ```text
-mi-repositorio/
- ├── app/              # Lógica principal de la aplicación
- ├── config/           # Archivos de configuración
- ├── database/         # Migraciones y seeders
- ├── public/           # Archivos públicos (CSS, JS, imágenes)
- ├── resources/        # Vistas (Blade) y recursos no compilados
- ├── routes/           # Rutas de la aplicación (web.php, api.php)
- └── README.md         # Documentación del proyecto
+Pract1-Controles/
+ ├── Properties/                 # Configuraciones, recursos y propiedades del ensamblado
+ ├── App.config                  # Archivo de configuración principal de la aplicación
+ ├── Form1.cs                    # Lógica principal y eventos del formulario (interfaz)
+ ├── Form1.Designer.cs           # Código autogenerado del diseño visual del formulario
+ ├── Form1.resx                  # Recursos específicos del formulario (textos, imágenes)
+ ├── Pract1-Controles.csproj     # Archivo principal del proyecto en C#
+ ├── Program.cs                  # Punto de entrada principal de la aplicación (Main)
+ ├── Pract1-Controles.slnx       # Archivo de la solución
+ ├── .gitattributes              # Configuración de atributos de rutas para Git
+ ├── .gitignore                  # Archivos y carpetas ignorados por el control de versiones
+ └── README.md                   # Documentación del proyecto
 
 ```
 ##Instrucciones de Ejecución / Uso
